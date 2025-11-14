@@ -29,6 +29,6 @@ export const saveAsXML = async (messages: MomoMessage[]) => {
 
     console.log(`Saved ${messages.length} messages to ${filePath}`);
   } catch (err) {
-    console.error('Error saving XML:', err);
+    console.error(`Error saving XML: ${err}`);
   }
 };
