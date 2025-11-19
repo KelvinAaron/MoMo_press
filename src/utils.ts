@@ -10,7 +10,7 @@ export interface SmsMessage {
   address: string;
   body: string;
   date: number;
-  [key: string]: any; // for any extra fields
+  [key: string]: any;
 }
 
 export function parseMomoMessage(text: string): MomoMessage {
